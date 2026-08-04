@@ -56,14 +56,14 @@ Handling 28+ million rows requires more than just dragging and dropping. This pr
 
 ## How to Recreate This Project
 1. **Database Setup:** Create a blank database in SQL Server named `UK_Property_Prices`.
-2. **Python ETL:** Run the provided `etl_pipeline.py` script. Ensure you have `pandas`, `sqlalchemy`, and `pyodbc` installed. The script will auto-detect your ODBC driver, clean the data, and bulk-insert it.
+2. **Python ETL:** Run the provided `UK_Property_Price_1995_2023.py` script. Ensure you have `pandas`, `sqlalchemy`, and `pyodbc` installed. The script will auto-detect your ODBC driver, clean the data, and bulk-insert it.
 3. **SQL Optimisation:** Execute the `optimisation_script.sql` file to apply persisted computed columns, clustered/columnstore indexes, and create the `vw_Property_Performance` view.
 4. **Power BI:** Open `UK_Property_Analytics.pbix`, update the SQL Server data source credentials if necessary, and click **Refresh**.
 
 ---
 
 ## Note
-*The Power BI file (115MB) exceeds GitHub's file size limits. Please contact me via email an i wil share the OneDrive link with you. Thanks*
+*The Power BI file (115MB) exceeds GitHub's file size limits. Please contact me via email and I will share the OneDrive link with you. Thanks*
 
 ## Author
 **Ion Turea**  
