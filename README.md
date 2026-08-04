@@ -54,18 +54,6 @@ Handling 28+ million rows requires more than just dragging and dropping. This pr
 
 ---
 
-## Dashboard Screenshots
-
-### Page 1: Executive Overview
-![Page 1 Executive Overview](./screenshots/page1_executive.png) 
-*(Replace with your actual screenshot file name)*
-
-### Page 2: Deep-Dive Analytics
-![Page 2 Deep-Dive Analytics](./screenshots/page2_deepdive.png) 
-*(Replace with your actual screenshot file name)*
-
----
-
 ## How to Recreate This Project
 1. **Database Setup:** Create a blank database in SQL Server named `UK_Property_Prices`.
 2. **Python ETL:** Run the provided `etl_pipeline.py` script. Ensure you have `pandas`, `sqlalchemy`, and `pyodbc` installed. The script will auto-detect your ODBC driver, clean the data, and bulk-insert it.
